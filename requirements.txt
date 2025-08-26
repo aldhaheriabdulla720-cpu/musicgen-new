@@ -1,0 +1,10 @@
+# Core
+runpod>=1.6.2
+numpy>=1.26.0
+soundfile>=0.12.1
+# Torch (CUDA 12 wheels)
+torch==2.3.1+cu121 ; platform_system == 'Linux' and platform_machine == 'x86_64' --find-links https://download.pytorch.org/whl/cu121
+torchaudio==2.3.1+cu121 ; platform_system == 'Linux' and platform_machine == 'x86_64' --find-links https://download.pytorch.org/whl/cu121
+# MusicGen / Audiocraft
+# Pin to a stable commit to avoid breaking changes
+git+https://github.com/facebookresearch/audiocraft@v0.0.2
